@@ -1,0 +1,93 @@
+body {
+  position: relative;
+  box-sizing: border-box;
+  background-color: black;
+}
+
+/* Box colors and sizes */
+.red {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+}
+
+.green {
+  width: 80px;
+  height: 80px;
+  background-color: green;
+}
+
+.blue {
+  width: 60px;
+  height: 60px;
+  background-color: blue;
+}
+
+.yellow {
+  width: 40px;
+  height: 40px;
+  background-color: yellow;
+}
+
+/* All exercise containers relative positioning */
+.exercise-1,
+.exercise-2,
+.exercise-3,
+.exercise-4 {
+  position: relative;
+}
+
+/* All nested divs absolute positioning */
+.exercise-1 div,
+.exercise-2 div,
+.exercise-3 div,
+.exercise-4 div {
+  position: absolute;
+}
+
+/* Exercise 2 vertical offset */
+.exercise-2 {
+  top: 120px;
+}
+
+/* Exercise 2 nested boxes offset inside red */
+.exercise-2 .green,
+.exercise-2 .blue,
+.exercise-2 .yellow {
+  top: 10px;
+  left: 10px;
+}
+
+/* Exercise 3 vertical offset */
+.exercise-3 {
+  top: 240px;
+}
+
+/* Exercise 3 green box relative */
+.exercise-3 .green {
+  position: relative;
+}
+
+/* Exercise 3 blue and yellow boxes bottom right */
+.exercise-3 .blue,
+.exercise-3 .yellow {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+
+/* Exercise 4 vertical offset */
+.exercise-4 {
+  top: 360px;
+}
+
+/* Exercise 4 blue box fixed to viewport right */
+.exercise-4 .blue {
+  position: fixed;
+  right: 0;
+}
+
+/* Exercise 4 yellow box aligned right (static position) */
+.exercise-4 .yellow {
+  right: 0;
+}

@@ -1,0 +1,155 @@
+/* =============================
+   JV Imperial Digital CV Styles
+   Box Model Enhanced (TSS)
+   ============================= */
+
+/* Import preferred Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap');
+
+/* Apply box-sizing globally */
+* {
+  box-sizing: border-box;
+}
+
+/* Global styles */
+body {
+  font-family: 'Manrope', 'Open Sans', sans-serif;
+  background-color: #ffffff;
+  color: #222;
+  margin: 20px;              /* Outer margin to visualize box model */
+  padding: 20px;             /* Inner padding for breathing space */
+  line-height: 1.6;
+  border: 4px solid #c3f570; /* Visible border to show box boundary */
+}
+
+/* Main container */
+main {
+  padding: 2em;
+}
+
+/* Header styling */
+header {
+  background-color: #0e5642ff;
+  color: #fff;
+  text-align: center;
+  padding: 1.5em 0;
+  margin-bottom: 2em;       /* Separate from rest of the page */
+  border-bottom: 4px solid #c3f570;
+}
+
+/* Headings with extra space using padding */
+h1, h2, h3 {
+  font-weight: 700;
+  margin-top: 1em;
+  text-transform: uppercase;
+  padding-bottom: 0.5em;     /* Padding below headers */
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+  color: #0e5642ff;
+}
+
+h3 {
+  font-size: 1.4rem;
+  color: #333;
+}
+
+/* Section box model enhancements */
+section {
+  margin-bottom: 2em;          /* Separate sections using margin */
+  padding: 1em;                /* Padding inside each section */
+  border: 2px solid #e0e0e0;   /* Section border for clarity */
+  border-left: 6px solid #c3f570;
+  background-color: #f9f9f9;
+}
+
+/* Links */
+a {
+  color: #0e5642ff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1em;
+}
+
+th, td {
+  padding: 0.75em 1em;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  background-color: #c3f570;
+  color: #0e5642ff;
+}
+
+/* Form styling */
+form {
+  padding: 2em;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  margin-top: 2em;
+  border: 2px solid #c3f570;
+}
+
+form label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 0.5em;
+}
+
+form input,
+form textarea,
+form select {
+  width: 100%;
+  padding: 0.75em;
+  margin-bottom: 1em;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+  outline: none; /* Removed for cleaner look */
+}
+
+/* Submit button */
+form button {
+  background-color: #0e5642ff;
+  color: white;
+  border: none;
+  padding: 0.75em 2em;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+form button:hover {
+  background-color: #0a4434;
+}
+
+/* Profile photo styling with box model props */
+.profile-photo {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  border: 4px solid #c3f570;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
